@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on AI models<br>👯 I’m looking to collaborate on GenAI<br>🤝 I’m looking for help with optimizing SLM's<br>🌱 I’m currently learning AI/ML and GenAI<br>💬 Ask me about new technologies <br>⚡ Fun fact
+🔭 I’m a Frontend Web Developer passionate about building websites <br>👯 I’m looking to collaborate on Web Development projects  <br>🤝 I’m exploring new technologies in Web Development and Programming  <br>🌱Ask me about turning ideas into reality<br>⚡ Fun fact
 
 
 ## 🌐 Socials:
